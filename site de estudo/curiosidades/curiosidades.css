@@ -1,0 +1,246 @@
+body {
+    background-color: #E0E1DD;
+}
+
+.header {
+    height: 100px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: left;
+    padding: 20px 30px;
+    background-color: #1c1c1c;
+    justify-content: space-between;
+}
+#h1h {
+    color: #1c2a1c;
+}
+
+.logoh {
+    width: 10%;
+    height: 100px;
+    object-fit: cover;
+    margin: 5px;
+    border-radius: 30%;
+}
+
+.navbar a {
+    color: #1c2a1c;
+    padding: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar {
+    display: flex;
+    gap: 25px;
+}
+
+a:hover {
+   color: #d4a373;
+}
+
+#h1curiosidade {
+    text-align: center;
+    color: #1c2a1c;
+    font-size: 40px;
+} 
+
+h2 {
+    text-align: center;
+    color: #1c2a1c;
+    margin-top: 60px;
+    font-size: 30px;
+}
+
+.primeiro-bloco {
+    display: flex;
+}
+
+.imagem1curiosidade {
+    width: 350px;
+    margin: 30px;
+    margin-top: 60px;
+    border-radius: 20px;
+}
+
+#historia {
+    text-align: center;
+    margin-right: 50px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    background-color: #3c593c;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.segundo-bloco {
+    display: flex;
+}
+
+.imagem2curiosidade {
+    width: 350px;
+    margin: 30px;
+    margin-top: 60px;
+    border-radius: 20px;
+    position: absolute;
+    right: 20px;
+}
+
+#cinema {
+    text-align: center;
+    margin-right: 500px;
+    margin-left: 50px;
+    margin-top: 100px;
+    position: relative;
+    background-color: #3c593c;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.terceiro-bloco {
+    display: flex;
+}
+
+.imagem3curiosidade {
+     width: 400px;
+    margin: 30px;
+    margin-top: 60px;
+    border-radius: 20px;
+}
+
+#calibres {
+    text-align: center;
+    margin-right: 50px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    background-color: #3c593c;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.quarto-bloco {
+    display: flex;
+}
+
+.imagem4curiosidade {
+    width: 350px;
+    margin: 30px;
+    margin-top: 60px;
+    border-radius: 20px;
+    position: absolute;
+    right: 20px;
+}
+
+#brasões {
+    text-align: center;
+    margin-right: 500px;
+    margin-left: 50px;
+    margin-top: 100px;
+    position: relative;
+    background-color: #3c593c;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.quinto-bloco {
+    display: flex;
+}
+
+.imagem5curiosidade {
+    width: 350px;
+    margin: 30px;
+    margin-top: 60px;
+    border-radius: 20px;
+}
+
+#curiosidades {
+    text-align: center;
+    margin-right: 50px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    background-color: #3c593c;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.sexto-bloco {
+    display: flex;
+}
+
+.imagem6curiosidade {
+    width: 350px;
+    margin: 30px;
+    margin-left: 150px;
+    margin-top: 60px;
+    border-radius: 20px;
+}
+
+.imagem7curiosidade {
+    width: 350px;
+    margin: 30px;
+    margin-right: 150px;
+    margin-top: 60px;
+    border-radius: 20px;
+    position: absolute;
+    right: 20px;
+}
+
+#evolução {
+    margin: 30px;
+    text-align: center;
+    background-color: #3c593c;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.aviso {
+    border-left: 4px solid #e9c464;
+    background: #2a2a2a ;
+    color: #f1faee;
+}
+
+.footer {
+  background-color: #0F0F0F;
+  color: #E0E1DD;
+  padding: 40px 20px;
+  margin-top: 60px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-logo {
+  width: 60px;   /* 🔧 ajuste o tamanho aqui */
+  height: auto;
+  border-radius: 10%;
+}
+
+.footer-brand h2 {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+
+.footer-text {
+  margin: 20px 0;
+  font-size: 0.9rem;
+  color: #B0B0B0;
+}
+
+
+.footer-copy {
+  font-size: 0.8rem;
+  color: #888;
+}
+

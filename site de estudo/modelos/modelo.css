@@ -1,0 +1,492 @@
+body {
+    background-color: #E0E1DD;
+}
+
+/* header*/
+.header {
+    height: 100px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: left;
+    padding: 20px 30px;
+    background-color: #1c1c1c;
+    justify-content: space-between;
+}
+#h1h {
+    color: #1c2a1c;
+}
+
+.logoh {
+    width: 10%;
+    height: 100px;
+    object-fit: cover;
+    margin: 5px;
+    border-radius: 30%;
+}
+
+.navbar a {
+    color: #1c2a1c;
+    padding: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar {
+    display: flex;
+    gap: 25px;
+}
+
+a:hover {
+   color: #d4a373;
+}
+
+h1 {
+    font-size: 30px;
+    color: #1c2a1c;
+    text-align: center;
+}
+
+h2 {
+    font-size: 20px;
+    text-align: center;
+    margin: 50px;
+}
+
+ul {
+    color: #E0E1DD;
+}
+
+#historia-pistolas {
+    text-align: center;
+    background-color: #3c593c;
+    padding: 15px;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.pistolas1 {
+    width: 300px;
+    background-color: #1c1c1c;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px;
+    margin: 20px;
+    text-align: center;
+}
+
+.pistolas1 img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card-informacões {
+    padding: 15px;
+}
+
+.pistolas1 h3 {
+    margin-bottom: 10px;
+    color: #3c593c;
+}
+
+.pistolas1 p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #E0E1DD;
+}
+
+
+.pistola2 {
+    width: 300px;
+    background-color: #1c1c1c;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px;
+    margin: 20px;
+    text-align: center;
+}
+
+.pistola2 img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card2-informacões {
+    padding: 15px;
+}
+
+.pistola2 h3 {
+    margin-bottom: 10px;
+    color: #3c593c;
+}
+
+.pistola2 p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #E0E1DD;
+}
+
+.pistolas {
+    display: flex;
+    margin-left: 250px;
+}
+
+#historia-revolvers {
+    text-align: center;
+    background-color: #3c593c;
+    padding: 15px;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.revolver1 {
+    width: 300px;
+    background-color: #1c1c1c;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px;
+    margin: 20px;
+    text-align: center;
+}
+
+.revolver1 img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card3-informacões {
+    padding: 15px;
+}
+
+.revolver1 h3 {
+    margin-bottom: 10px;
+    color: #3c593c;
+}
+
+.revolver1 p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #E0E1DD;
+}
+
+
+.revolver2 {
+    width: 300px;
+    background-color: #1c1c1c;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px;
+    margin: 20px;
+    text-align: center;
+}
+
+.revolver2 img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card4-informacões {
+    padding: 15px;
+}
+
+.revolver2 h3 {
+    margin-bottom: 10px;
+    color: #3c593c;
+}
+
+.revolver2 p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #E0E1DD;
+}
+
+
+.revolvers {
+    display: flex;
+    margin-left: 250px;
+}
+
+#historia-fuzil {
+    text-align: center;
+    background-color: #3c593c;
+    padding: 15px;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.fuzil1 {
+    width: 300px;
+    background-color: #1c1c1c;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px;
+    margin: 20px;
+    text-align: center;
+}
+
+.fuzil1 img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card5-informacões {
+    padding: 15px;
+}
+
+.fuzil1 h3 {
+    margin-bottom: 10px;
+    color: #3c593c;
+}
+
+.fuzil1 p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #E0E1DD;
+}
+
+
+.fuzil2 {
+    width: 300px;
+    background-color: #1c1c1c;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px;
+    margin: 20px;
+    text-align: center;
+}
+
+.fuzil2 img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card6-informacões {
+    padding: 15px;
+}
+
+.fuzil2 h3 {
+    margin-bottom: 10px;
+    color: #3c593c;
+}
+
+.fuzil2 p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #E0E1DD;
+}
+
+
+.fuzis {
+    display: flex;
+    margin-left: 250px;
+}
+
+#historia-escopetas {
+    text-align: center;
+    background-color: #3c593c;
+    padding: 15px;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.escopeta1 {
+    width: 300px;
+    background-color: #1c1c1c;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px;
+    margin: 20px;
+    text-align: center;
+}
+
+.escopeta1 img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card7-informacões {
+    padding: 15px;
+}
+
+.escopeta1 h3 {
+    margin-bottom: 10px;
+    color: #3c593c;
+}
+
+.escopeta1 p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #E0E1DD;
+}
+
+
+.escopeta2 {
+    width: 300px;
+    background-color: #1c1c1c;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px;
+    margin: 20px;
+    text-align: center;
+}
+
+.escopeta2 img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card8-informacões {
+    padding: 15px;
+}
+
+.escopeta2 h3 {
+    margin-bottom: 10px;
+    color: #3c593c;
+}
+
+.escopeta2 p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #E0E1DD;
+}
+
+
+.escopetas {
+    display: flex;
+    margin-left: 250px;
+}
+
+#historia-fuzil-de-precisão {
+    text-align: center;
+    background-color: #3c593c;
+    padding: 15px;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.fprecisão1 {
+    width: 300px;
+    background-color: #1c1c1c;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px;
+    margin: 20px;
+    text-align: center;
+}
+
+.fprecisão1 img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card9-informacões {
+    padding: 15px;
+}
+
+.fprecisão1 h3 {
+    margin-bottom: 10px;
+    color: #3c593c;
+}
+
+.fprecisão1 p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #E0E1DD;
+}
+
+
+.fprecisão2 {
+    width: 300px;
+    background-color: #1c1c1c;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px;
+    margin: 20px;
+    text-align: center;
+}
+
+.fprecisão2 img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card10-informacões {
+    padding: 15px;
+}
+
+.fprecisão2 h3 {
+    margin-bottom: 10px;
+    color: #3c593c;
+}
+
+.fprecisão2 p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #E0E1DD;
+}
+
+.fuzil-de-precisão {
+    display: flex;
+    margin-left: 250px;
+}
+
+.aviso {
+    border-left: 4px solid #e9c464;
+    background: #2a2a2a ;
+    color: #f1faee;
+}
+
+.footer {
+  background-color: #0F0F0F;
+  color: #E0E1DD;
+  padding: 40px 20px;
+  margin-top: 60px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-logo {
+  width: 60px;   /* 🔧 ajuste o tamanho aqui */
+  height: auto;
+  border-radius: 10%;
+}
+
+.footer-brand h2 {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+
+.footer-text {
+  margin: 20px 0;
+  font-size: 0.9rem;
+  color: #B0B0B0;
+}
+
+
+.footer-copy {
+  font-size: 0.8rem;
+  color: #888;
+}
+

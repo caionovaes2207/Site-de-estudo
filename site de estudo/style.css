@@ -1,0 +1,210 @@
+body {
+    background-color: #E0E1DD;
+}
+
+/* header*/
+.header {
+    height: 100px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: left;
+    padding: 20px 30px;
+    background-color: #1c1c1c;
+    justify-content: space-between;
+}
+#h1h {
+    color: #1c2a1c;
+}
+
+.logoh {
+    width: 10%;
+    height: 100px;
+    object-fit: cover;
+    margin: 5px;
+    border-radius: 30%;
+}
+
+.navbar a {
+    color: #1c2a1c;
+    padding: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar {
+    display: flex;
+    gap: 25px;
+}
+
+a:hover {
+   color: #d4a373;
+}
+/* header*/
+
+.imghome {
+    width: 300px;
+    right: 100px;
+    border-radius: 10%;
+    align-items: center;
+    box-shadow: 3px 3px 3px 3px;
+}
+
+.inicio {
+    color: #1c2a1c;
+    text-align: center;
+}
+
+#p1 {
+    background-color: #3c593c;
+    margin-top: 10px;
+    margin: 30px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#h2home {
+    text-align: center;
+    color: #1c2a1c;
+}
+
+#motivo {
+    text-align: center;
+    margin-top: 20px;
+    margin: 30px;
+    background-color: #3c593c;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#h2home2 {
+    text-align: center;
+    color: #1c2a1c;
+}
+
+.card1 {
+    width: 280px;
+    background-color: #1c2a1c;
+    border-radius: 10px;
+}
+
+.card1 h3 {
+    color: #E0E1DD;
+    margin: 15px;
+}
+
+.card1 p {
+    margin: 0px 15px 20px;
+    font-size: 0.95rem;
+}
+
+.card2 {
+    width: 280px;
+    background-color: #1c2a1c;
+    border-radius: 10px;
+}
+
+.card2 h3 {
+    color: #E0E1DD;
+    margin: 15px;
+}
+
+.card2 p {
+    margin: 0px 15px 20px;
+    font-size: 0.95rem;
+}
+
+.card3 {
+    width: 280px;
+    background-color: #1c2a1c;
+    border-radius: 10px;
+}
+
+.card3 h3 {
+    color: #E0E1DD;
+    margin: 15px;
+}
+
+.card3 p {
+    margin: 0px 15px 20px;
+    font-size: 0.95rem;
+}
+
+.card4 {
+    width: 280px;
+    background-color: #1c2a1c;
+    border-radius: 10px;
+}
+
+.card4 h3 {
+    color: #E0E1DD;
+    margin: 15px;
+}
+
+.card4 p {
+    margin: 0px 15px 20px;
+    font-size: 0.95rem;
+}
+
+.cards {
+    display: flex;
+     gap: 25px;
+     text-align: center;
+     padding: 50px;
+}
+
+#h2aviso {
+    text-align: center;
+}
+
+.aviso {
+    border-left: 4px solid #e9c464;
+    background: #2a2a2a ;
+    color: #f1faee;
+}
+
+/*roda pé*/
+.footer {
+  background-color: #0F0F0F;
+  color: #E0E1DD;
+  padding: 40px 20px;
+  margin-top: 60px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-logo {
+  width: 60px;   /* 🔧 ajuste o tamanho aqui */
+  height: auto;
+  border-radius: 10%;
+}
+
+.footer-brand h2 {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+
+.footer-text {
+  margin: 20px 0;
+  font-size: 0.9rem;
+  color: #B0B0B0;
+}
+
+
+.footer-copy {
+  font-size: 0.8rem;
+  color: #888;
+}
+/*roda pé*/
